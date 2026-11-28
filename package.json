@@ -1,0 +1,11 @@
+{
+  "name": "flash-tennis",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "ws": "8.23.0"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "projectname": "闪拍网球",
+  "description": "原创街机网球小游戏",
+  "appid": "",
+  "compileType": "game",
+  "miniprogramRoot": "minigame/",
+  "setting": {
+    "es6": true
+  }
+}
